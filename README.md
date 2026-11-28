@@ -1,7 +1,7 @@
 # 桌面倒计日 · CountDay
 
 一个仿 [CountBoard](https://github.com/Gaoyongxian666/CountBoard) 的 Windows 桌面倒计日小工具：
-半透明圆角卡片贴在桌面最底层，随时能看到「还有多少天」，不挡任何窗口，支持开机自启。
+半透明圆角卡片贴在桌面最底层，随时能看到「还有多少天」，不挡任何窗口，支持开机自启。修复了桌面置底的显示错误，支持更多主题。
 
 技术栈：Python + PySide6（Qt 自绘），Win32 API 处理窗口层级与自启，PyInstaller 打包为单文件 exe。
 
